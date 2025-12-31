@@ -1,0 +1,99 @@
+body{
+    position:absolute;
+    top:100px;
+    bottom:90px;
+    left:130px;
+    right: 130px;
+    border: 12px solid rgb(255, 255, 255);
+    border-radius: 20px;
+    outline: none;
+    padding: 80px 250px ;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
+    
+}
+.z
+{
+     position: relative;
+    right:210px;
+    bottom: 30px; 
+}
+input.a{
+    position: relative;
+    left:230px;
+    bottom: 80px;
+    padding:10px 70px;
+    text-align: left;
+
+}
+h.c
+{
+    position: relative;
+    right:210px;
+    bottom: 60px;
+}
+a.b
+{
+    position: relative;
+    left:230px;
+    bottom: 80px;
+    text-decoration: none;
+
+}
+p.d
+{
+    position: relative;
+    left:230px;
+    bottom: 50px;
+    text-decoration: none;
+}
+a.f
+{
+    position: relative;
+    left:480px;
+    bottom: 30px;
+    text-decoration: none;
+}
+input.g
+{
+    color: white;
+    background-color: rgb(25, 96, 210);
+    border-radius: 20px;
+    border: None;
+    position: relative;
+    left:535px;
+    bottom: 30px;
+    padding:5px 9px;
+}
+p.k
+{
+    position: absolute;
+    left:10px;
+}
+h.p
+{
+    position: absolute;
+    left:700px;
+    top:380px;
+    
+}
+h.q
+{
+    position: absolute;
+    left:800px;
+    top:380px;
+    
+}
+h.r
+{
+    position: absolute;
+    left:900px;
+    top:380px;
+}
+a.h
+{
+    text-decoration: none;
+}
+select
+{
+    border-color: rgb(232, 232, 232);
+}

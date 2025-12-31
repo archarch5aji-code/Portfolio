@@ -1,0 +1,15 @@
+ol
+{
+    
+    list-style-type: lower-roman;
+}
+ul.a
+{
+    list-style-type:armenian;
+
+}
+ul.b
+{
+    list-style-type:disc;
+
+}
